@@ -1,0 +1,6 @@
+{
+  "name": "ModLab AWGN — Digital Modulation Simulator",
+  "description": "Interactive Monte Carlo digital modulation and AWGN channel simulator with constellation analysis, BER/SER sweeps, Gray vs. natural mapping, bandwidth/cost modeling, and link-selection challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
